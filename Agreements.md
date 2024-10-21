@@ -3,7 +3,7 @@
 
 # Definition of Done
 ## Endpoints
-- It has to be documented in our wiki: endpoints
+- It has to be documented in our wiki: [Endpoints](https://github.com/sistemasweb5/UserManager/wiki/Endpoints)
 - Integration testing, it should have a test to verify the endpoint is working well
 
 ## User interface
