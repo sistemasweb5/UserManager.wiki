@@ -3,24 +3,39 @@
 ## [GET] /client/
 Returns a list of all registered clients.
 ```
-[
-  {
-    "Id": "1e3b5ecf-1c7f-4a8e-9a25-abc123abc123",
-    "Name": "John Doe",
-    "EmailAddress": "johndoe@example.com",
-    "CategoryId": "b1a1c1a1-1111-1111-1111-111111111111"
+      "Rol": "Worker"
+    },
+    "WorkSchedule": {
+      "Id": "25d66a97-60cf-4767-ad9c-d183d96d6914",
+      "StartTime": "9.00",
+      "EndTime": "17.00"
+    },
+    "Specialties": []
   },
   {
-    "Id": "4f64f4e5-8d79-456b-a5d4-657b8b8f9007",
-    "Name": "John Doe",
-    "EmailAddress": "johndoe@example.com",
-    "CategoryId": "b1a1c1a1-1111-1111-1111-111111111111"
-  },
-  {
-    "Id": "f2408988-f370-45ad-a120-453eb9e258fd",
-    "Name": "John Doe",
-    "EmailAddress": "johndoe@example.com",
-    "CategoryId": "b1a1c1a1-1111-1111-1111-111111111111"
+    "Client": {
+      "Id": "f76ddc01-1613-4082-845c-a5a7ba127519",
+      "Name": "Slim shady",
+      "EmailAddress": "fake_email@mail.com",
+      "CategoryId": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+      "WorkScheduleId": "c9b1bfab-d6ed-421b-98cd-a46db238a987"
+    },
+    "Category": {
+      "Id": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+      "Rol": "Worker"
+    },
+    "WorkSchedule": {
+      "Id": "c9b1bfab-d6ed-421b-98cd-a46db238a987",
+      "StartTime": "9.00",
+      "EndTime": "17.00"
+    },
+    "Specialties": [
+      {
+        "Id": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+        "Name": "Plumber",
+        "ClientId": "f76ddc01-1613-4082-845c-a5a7ba127519"
+      }
+    ]
   }
 ]
 ```
@@ -28,10 +43,30 @@ Returns a list of all registered clients.
 ## [GET] /client/{id}
 Returns a client that matches with the ID
 ```
-  {
-    "Id": "f2408988-f370-45ad-a120-453eb9e258fd",
-    "Name": "John Doe",
-    "EmailAddress": "johndoe@example.com",
-    "CategoryId": "b1a1c1a1-1111-1111-1111-111111111111"
+{
+    "Client": {
+      "Id": "f76ddc01-1613-4082-845c-a5a7ba127519",
+      "Name": "Slim shady",
+      "EmailAddress": "fake_email@mail.com",
+      "CategoryId": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+      "WorkScheduleId": "c9b1bfab-d6ed-421b-98cd-a46db238a987"
+    },
+    "Category": {
+      "Id": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+      "Rol": "Worker"
+    },
+    "WorkSchedule": {
+      "Id": "c9b1bfab-d6ed-421b-98cd-a46db238a987",
+      "StartTime": "9.00",
+      "EndTime": "17.00"
+    },
+    "Specialties": [
+      {
+        "Id": "85e01f87-843c-4bd1-bd20-32f96c0e42e7",
+        "Name": "Plumber",
+        "ClientId": "f76ddc01-1613-4082-845c-a5a7ba127519"
+      }
+    ]
   }
+}
 ``` 
